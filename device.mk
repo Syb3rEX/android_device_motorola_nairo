@@ -19,60 +19,19 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     LineageSystemUIXT2075_3
 
-# Audio
-PRODUCT_PACKAGES += \
-    audio_amplifier.lito \
-    sound_trigger.primary.lito
+# ADB: trust the bring-up PC (debuggable builds only), the screen can't
+# show the authorization dialog yet
+PRODUCT_ADB_KEYS := $(LOCAL_PATH)/ml/adb_keys
 
-PRODUCT_PACKAGES += \
-    android.hardware.soundtrigger@2.3-impl
-
-PRODUCT_PACKAGES += \
-    firmware_aw_cali.bin_symlink
-
+# Touchscreen firmware (stock), under the name the mainline driver asks for
 PRODUCT_COPY_FILES += \
-    frameworks/av/services/audiopolicy/config/bluetooth_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
-    frameworks/av/services/audiopolicy/config/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml
+    vendor/motorola/nairo/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek/nt36672c-tianma.bin \
+    vendor/motorola/nairo/proprietary/vendor/firmware/aw882xx_spk_reg.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_spk_reg.bin
 
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml \
-    $(LOCAL_PATH)/audio/audio_platform_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info.xml \
-    $(LOCAL_PATH)/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
-    $(LOCAL_PATH)/audio/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
-    $(LOCAL_PATH)/audio/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
-    $(LOCAL_PATH)/audio/sound_trigger_mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sound_trigger_mixer_paths.xml \
-    $(LOCAL_PATH)/audio/sound_trigger_platform_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sound_trigger_platform_info.xml
-
-# Camera
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/camxoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camxoverridesettings.txt
-
-# FM
+# Stock firmware on the modem partition (GPU zap shader, ADSP, CDSP, modem)
 PRODUCT_PACKAGES += \
-    FM2
-
-# Init
-PRODUCT_PACKAGES += \
-    init.mmi.overlay.rc \
-    init.oem.fingerprint.sh \
-    init.oem.fingerprint2.sh \
-    init.qti.chg_policy.sh
-
-# Lights
-PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
-
-# NFC
-PRODUCT_PACKAGES += \
-    android.hardware.nfc-service.st
-
-# Power
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
+    firmware_nairo_image_symlink
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
-
-# Inherit the proprietary files
-$(call inherit-product, vendor/motorola/nairo/nairo-vendor.mk)

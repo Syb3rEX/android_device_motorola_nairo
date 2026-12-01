@@ -8,56 +8,57 @@ include device/motorola/sm7250-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/motorola/nairo
 
-# Audio
-AUDIO_FEATURE_ENABLED_EXT_AMPLIFIER := true
-AUDIO_FEATURE_ENABLED_EXTENDED_COMPRESS_FORMAT := true
-BOARD_SUPPORTS_OPENSOURCE_STHAL := true
-
 # Display
 TARGET_SCREEN_DENSITY := 420
 
-# HIDL
-DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+# DTB: only nairo's, so ABL can't pick another board's DTB with the same msm-id
+TARGET_KERNEL_DTB := qcom/sm7250-motorola-nairo.dtb
+TARGET_DTB_LIST_WILDCARD := qcom/sm7250-motorola-nairo
+
+# DTBO: ABL aborts the boot when its overlay doesn't apply; the mainline DT
+# carries a sink for the overlays of this LineageOS dtbo
+BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
+
+# Kernel modules loaded at boot (touch, fuel gauge, charger)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := \
+    gpi \
+    i2c-qcom-geni \
+    spi-geni-qcom \
+    nt36xxx_spi \
+    qcom_qg \
+    qcom_smbx \
+    qcom-refgen-regulator \
+    qcom-lcdb-regulator \
+    panel-novatek-nt36672c \
+    msm \
+    pinctrl-sm6350-lpass-lpi \
+    snd-soc-lpass-va-macro \
+    snd-soc-lpass-rx-macro \
+    snd-soc-lpass-tx-macro \
+    soundwire-qcom \
+    snd-soc-wcd938x \
+    snd-soc-wcd938x-sdw \
+    snd-soc-aw882xx \
+    apr \
+    q6core \
+    q6afe-clocks \
+    q6afe-dai \
+    q6asm-dai \
+    q6routing \
+    q6mvm \
+    q6cvs \
+    q6cvp \
+    q6voice \
+    q6voice-dai \
+    snd-soc-sm8250
 
 # Partitions
 BOARD_DTBOIMG_PARTITION_SIZE := 4194304
 BOARD_SUPER_PARTITION_SIZE := 9730785280
 BOARD_MOTO_DYNAMIC_PARTITIONS_SIZE := 4861198336 # (BOARD_SUPER_PARTITION_SIZE / 2) - 4MB
 
-# ODM
-ODM_MANIFEST_SKUS := \
-    dn \
-    f \
-    n
-
-ODM_MANIFEST_DN_FILES := $(DEVICE_PATH)/odm/manifest_dn.xml
-ODM_MANIFEST_F_FILES := $(DEVICE_PATH)/odm/manifest_f.xml
-ODM_MANIFEST_N_FILES := $(DEVICE_PATH)/odm/manifest_n.xml
-
 # Properties
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
-TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
-
-# Copy to recovery
-BOARD_RECOVERY_KERNEL_MODULES_LOAD := \
-    utags \
-    mmi_annotate \
-    mmi_info \
-    tzlog_dump \
-    mmi_sys_temp \
-    qpnp-power-on-mmi \
-    wl2864c \
-    qpnp-smbcharger-mmi \
-    sensors_class \
-    mmi_relay \
-    touchscreen_mmi \
-    sx933x_sar \
-    nova_0flash_mmi
-
-RECOVERY_KERNEL_MODULES := $(addsuffix .ko,$(BOARD_RECOVERY_KERNEL_MODULES_LOAD))
 
 # Security
 VENDOR_SECURITY_PATCH := 2022-09-01
-
-# Inherit the proprietary files
-include vendor/motorola/nairo/BoardConfigVendor.mk

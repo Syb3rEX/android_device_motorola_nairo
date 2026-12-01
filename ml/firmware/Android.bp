@@ -1,0 +1,15 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock firmware images on the modem partition (/vendor/firmware_mnt):
+// GPU zap shader, ADSP, CDSP and modem, under the directory the mainline
+// DT names them in
+
+install_symlink {
+    name: "firmware_nairo_image_symlink",
+    vendor: true,
+    installed_location: "firmware/qcom/sm7250/motorola/nairo",
+    symlink_target: "/vendor/firmware_mnt/image",
+}
