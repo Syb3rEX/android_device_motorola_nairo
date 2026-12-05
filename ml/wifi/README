@@ -1,0 +1,28 @@
+Wi-Fi board data (WCN3990, ath10k)
+
+Stock's cnss-daemon downloads one of Motorola's board data files from the
+modem partition (/vendor/firmware_mnt/image), picked by device, radio
+(ro.boot.radio) and WLAN chip:
+
+  chip 0x320:  bdwlan_nairo_<pa>.bin
+  chip 0x4320: bdwlanu_nairo_<pa>.bin
+  <pa>: ipae for radio EMLA, ipav for VZW, ipa otherwise (ipav == ipa)
+
+ath10k reads them from board-2.bin, keyed by chip ID and the DT variant
+(qcom,calibration-variant = "motorola_nairo"). One board-2.bin per region,
+in the nairo vendor repo, built with sm7250-common ml/wifi/tools:
+
+  ath10k-board2.py board-2-<pa>.bin \
+    "bus=snoc,qmi-board-id=ff,qmi-chip-id=320,variant=motorola_nairo=bdwlan_nairo_<pa>.bin" \
+    "bus=snoc,qmi-board-id=ff,qmi-chip-id=4320,variant=motorola_nairo=bdwlanu_nairo_<pa>.bin"
+
+Inputs (nairo RPNS31.Q1-51-40-11-4-13 modem partition, md5):
+  88653c70820ec2784b5a3ef084144342  bdwlan_nairo_ipa.bin
+  5f4c27cb4d9ce43c7d0a6f969f941700  bdwlanu_nairo_ipa.bin
+  61e311a8f1487f418199b10b1d3b4aeb  bdwlan_nairo_ipae.bin
+  05f8f65be833e91194f11705d8a930be  bdwlanu_nairo_ipae.bin
+
+/vendor/firmware/ath10k/WCN3990/hw1.0/board-2.bin is the ipa data;
+init.nairo.ml.rc bind mounts board-2-ipae.bin over it for radio EMLA before
+ath10k_snoc loads. (The kernel loads it itself, and SELinux doesn't let it
+follow links into /mnt/vendor.)

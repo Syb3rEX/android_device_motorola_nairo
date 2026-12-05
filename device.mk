@@ -37,6 +37,15 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     firmware_nairo_image_symlink
 
+# Init
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/ml/init.nairo.ml.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nairo.ml.rc
+
+# Wi-Fi board data per region (ml/wifi/README)
+PRODUCT_COPY_FILES += \
+    vendor/motorola/nairo/proprietary/vendor/firmware/ath10k/WCN3990/hw1.0/board-2-ipa.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/board-2.bin \
+    vendor/motorola/nairo/proprietary/vendor/firmware/ath10k/WCN3990/hw1.0/board-2-ipae.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/board-2-ipae.bin
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

@@ -1,0 +1,7 @@
+# lineage-24.0-ml: nairo on a mainline kernel.
+
+# Wi-Fi board data by region, as stock cnss-daemon picks it: ipae for radio
+# EMLA, ipa (board-2.bin) for everything else. sm7250-common loads
+# ath10k_snoc at late-fs. See ml/wifi/README.
+on post-fs && property:ro.boot.radio=EMLA
+    mount none /vendor/firmware/ath10k/WCN3990/hw1.0/board-2-ipae.bin /vendor/firmware/ath10k/WCN3990/hw1.0/board-2.bin bind
