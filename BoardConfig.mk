@@ -19,8 +19,10 @@ TARGET_DTB_LIST_WILDCARD := qcom/sm7250-motorola-nairo
 # carries a sink for the overlays of this LineageOS dtbo
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 
-# Kernel modules loaded at boot (touch, fuel gauge, charger)
+# Kernel modules loaded at boot. mmi_info has to be in SMEM before the
+# modem boots.
 BOARD_VENDOR_KERNEL_MODULES_LOAD := \
+    mmi_info \
     gpi \
     i2c-qcom-geni \
     spi-geni-qcom \
