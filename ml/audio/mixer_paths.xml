@@ -1,0 +1,2093 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Generated from the stock nairo mixer_paths.xml for the mainline kernel
+     by convert-mixer-paths.py; controls the mainline card does not have
+     are kept as comments. -->
+<mixer>
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Device Mute" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Device Mute" value="-1" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Device Mute" value="20" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Tx Mute" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Tx Mute" value="-1" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Tx Mute" value="500" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Gain" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Gain" value="-1" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Rx Gain" value="20" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voice Sidetone Enable" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Tx Mute" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Tx Mute" value="500" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Rx Gain" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Rx Gain" value="20" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Mode Config" value="12" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Rate Config" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Evrc Min Max Rate Config" value="1" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Evrc Min Max Rate Config" value="4" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip Dtx Mode" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="OFF" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia7" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia8" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia16" value="0" /> -->
+    <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia1" value="0" />
+    <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia5" value="0" />
+    <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia8" value="0" />
+    <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia4" value="0" />
+    <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia7" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia16" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia5 Mixer AFE_PCM_TX" value="0" /> -->
+    <ctl name="MultiMedia5 Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer TX_CDC_DMA_TX_3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer TX_CDC_DMA_TX_4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer AFE_PCM_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer TX_CDC_DMA_TX_3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer TX_CDC_DMA_TX_4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia6" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia7" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia8" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia9" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia16" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia6" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia7" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia8" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia9" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia16" value="0" /> -->
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia1" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia2" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia3" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia4" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia5" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia7" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia8" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia16" value="0" /> -->
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia1" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia2" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia3" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia4" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia5" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia7" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia8" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia16" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia7" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia8" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia16" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia2 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia5 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer USB_AUDIO_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="One" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Channels" value="One" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Channels" value="One" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VI_FEED_TX Channels" value="One" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Format" value="UNPACKED" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Format" value="UNPACKED" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Format" value="UNPACKED" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="HFP_SLIM7_UL_HL Switch" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="None" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL10 MUX" value="None" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="Zero" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia7" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia10" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia11" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia12" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia13" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia14" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia15" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia16" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer AFE_PCM_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_8 LOOPBACK Volume" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_8_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_8_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer SLIM_8_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia2 Mixer SLIM_8_TX" value="0" /> -->
+    <ctl name="RX_CODEC_DMA_RX_0 Voice Mixer VoiceMMode1" value="0" />
+    <ctl name="RX_CODEC_DMA_RX_0 Voice Mixer VoiceMMode1" value="0" />
+    <ctl name="SEC_MI2S_RX Voice Mixer VoiceMMode1" value="0" />
+    <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer TX_CDC_DMA_TX_4_MMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer VoiceMMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer SLIM_7_TX_MMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer VoiceMMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer AFE_PCM_TX_MMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer USB_AUDIO_TX_MMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_4_MMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer SLIM_7_TX_MMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer AFE_PCM_TX_MMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer USB_AUDIO_TX_MMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Channels" value="One" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_TX Channels" value="Two" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="VOC_EXT_EC MUX" value="NONE" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RT_PROXY_1_RX SetCalMode" value="CAL_MODE_NONE" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RT_PROXY_1_TX SetCalMode" value="CAL_MODE_NONE" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia9 Mixer VOC_REC_UL" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia9 Mixer VOC_REC_DL" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer VOC_REC_UL" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer VOC_REC_DL" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Incall_Music Audio Mixer MultiMedia2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Incall_Music Audio Mixer MultiMedia9" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_4_Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer SLIM_7_TX_Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer AFE_PCM_TX_Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer USB_AUDIO_TX_Voip" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia6" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer SLIM_7_TX" value="0" /> -->
+    <ctl name="MultiMedia8 Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer AFE_PCM_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_8" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE Input Channels" value="Zero" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="SLIM7_RX ADM Channels" value="Zero" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia3" value="0" /> -->
+    <ctl name="RX_MACRO RX0 MUX" value="ZERO" />
+    <ctl name="RX_MACRO RX1 MUX" value="ZERO" />
+    <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Channels" value="One" /> -->
+    <ctl name="RX INT0_1 MIX1 INP0" value="ZERO" />
+    <ctl name="RX INT0_1 MIX1 INP1" value="ZERO" />
+    <ctl name="RX INT0_1 MIX1 INP2" value="ZERO" />
+    <ctl name="RX INT1_1 MIX1 INP0" value="ZERO" />
+    <ctl name="RX INT1_1 MIX1 INP1" value="ZERO" />
+    <ctl name="RX INT1_1 MIX1 INP2" value="ZERO" />
+    <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia1" value="0" />
+    <ctl name="RX INT0 DEM MUX" value="NORMAL_DSM_OUT" />
+    <ctl name="RX INT1 DEM MUX" value="NORMAL_DSM_OUT" />
+    <ctl name="RX_COMP1 Switch" value="0" />
+    <ctl name="RX_COMP2 Switch" value="0" />
+    <ctl name="HPHL_COMP Switch" value="0" />
+    <ctl name="HPHR_COMP Switch" value="0" />
+    <ctl name="EAR_RDAC Switch" value="0" />
+    <ctl name="HPHL_RDAC Switch" value="0" />
+    <ctl name="HPHR_RDAC Switch" value="0" />
+    <ctl name="AUX_RDAC Switch" value="0" />
+    <!-- not on mainline (enum value not on mainline): <ctl name="RDAC3_MUX" value="ZERO" /> -->
+    <ctl name="RX_EAR Mode Switch" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="One" /> -->
+    <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="0" />
+    <ctl name="ADC1_MIXER Switch" value="0" />
+    <ctl name="ADC2_MIXER Switch" value="0" />
+    <ctl name="DEC0_BCS Switch" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC0" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC1" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC2" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC3" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC4" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC5" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC6" value="0" />
+    <ctl name="TX_AIF1_CAP Mixer DEC7" value="0" />
+    <ctl name="TX DEC0 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX0" value="ZERO" />
+    <ctl name="TX SMIC MUX0" value="ZERO" />
+    <ctl name="TX DEC1 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX1" value="ZERO" />
+    <ctl name="TX SMIC MUX1" value="ZERO" />
+    <ctl name="TX DEC2 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX2" value="ZERO" />
+    <ctl name="TX SMIC MUX2" value="ZERO" />
+    <ctl name="TX DEC3 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX3" value="ZERO" />
+    <ctl name="TX SMIC MUX3" value="ZERO" />
+    <ctl name="TX DEC4 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX4" value="ZERO" />
+    <ctl name="TX SMIC MUX4" value="ZERO" />
+    <ctl name="TX DEC5 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX5" value="ZERO" />
+    <ctl name="TX SMIC MUX5" value="ZERO" />
+    <ctl name="TX DEC6 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX6" value="ZERO" />
+    <ctl name="TX SMIC MUX6" value="ZERO" />
+    <ctl name="TX DEC7 MUX" value="MSM_DMIC" />
+    <ctl name="TX DMIC MUX7" value="ZERO" />
+    <ctl name="TX SMIC MUX7" value="ZERO" />
+    <ctl name="RX_RX0 Digital Volume" value="84" />
+    <ctl name="RX_RX1 Digital Volume" value="84" />
+    <ctl name="RX_RX2 Digital Volume" value="84" />
+    <ctl name="HPHL Volume" value="20" />
+    <ctl name="HPHR Volume" value="20" />
+    <!-- not on mainline (no such control on mainline): <ctl name="EAR SPKR PA Gain" value="G_DEFAULT" /> -->
+    <ctl name="TX_DEC0 Volume" value="90" />
+    <ctl name="TX_DEC1 Volume" value="90" />
+    <ctl name="TX_DEC2 Volume" value="90" />
+    <ctl name="TX_DEC3 Volume" value="90" />
+    <ctl name="TX_DEC4 Volume" value="84" />
+    <ctl name="TX_DEC5 Volume" value="84" />
+    <ctl name="TX_DEC6 Volume" value="84" />
+    <ctl name="TX_DEC7 Volume" value="84" />
+    <ctl name="ADC1 Volume" value="12" />
+    <ctl name="ADC2 Volume" value="12" />
+    <ctl name="ADC3 Volume" value="12" />
+    <ctl name="RX_HPH PWR Mode" value="ULP" />
+    <ctl name="RX HPH Mode" value="CLS_H_ULP" />
+    <ctl name="IIR0 Band1" id="0" value="268435456" />
+    <ctl name="IIR0 Band1" id="1" value="0" />
+    <ctl name="IIR0 Band1" id="2" value="0" />
+    <ctl name="IIR0 Band1" id="3" value="0" />
+    <ctl name="IIR0 Band1" id="4" value="0" />
+    <ctl name="IIR0 Band2" id="0" value="268435456" />
+    <ctl name="IIR0 Band2" id="1" value="0" />
+    <ctl name="IIR0 Band2" id="2" value="0" />
+    <ctl name="IIR0 Band2" id="3" value="0" />
+    <ctl name="IIR0 Band2" id="4" value="0" />
+    <ctl name="IIR0 Band3" id="0" value="268435456" />
+    <ctl name="IIR0 Band3" id="1" value="0" />
+    <ctl name="IIR0 Band3" id="2" value="0" />
+    <ctl name="IIR0 Band3" id="3" value="0" />
+    <ctl name="IIR0 Band3" id="4" value="0" />
+    <ctl name="IIR0 Band4" id="0" value="268435456" />
+    <ctl name="IIR0 Band4" id="1" value="0" />
+    <ctl name="IIR0 Band4" id="2" value="0" />
+    <ctl name="IIR0 Band4" id="3" value="0" />
+    <ctl name="IIR0 Band4" id="4" value="0" />
+    <ctl name="IIR0 Band5" id="0" value="268435456" />
+    <ctl name="IIR0 Band5" id="1" value="0" />
+    <ctl name="IIR0 Band5" id="2" value="0" />
+    <ctl name="IIR0 Band5" id="3" value="0" />
+    <ctl name="IIR0 Band5" id="4" value="0" />
+    <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band1" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band2" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band5" value="0" /> -->
+    <ctl name="IIR0 INP0 Volume" value="54" />
+    <ctl name="IIR0 INP0 MUX" value="ZERO" />
+    <ctl name="IIR0 INP1 MUX" value="ZERO" />
+    <ctl name="IIR0 INP2 MUX" value="ZERO" />
+    <ctl name="IIR0 INP3 MUX" value="ZERO" />
+    <!-- not on mainline (no such control on mainline): <ctl name="GSM mode Enable" value="OFF" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer TX_CDC_DMA_TX_3" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer TX_CDC_DMA_TX_4" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer SLIM_7_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer SLIM_8_TX" value="0" /> -->
+    <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer USB_AUDIO_TX" value="0" /> -->
+    <path name="gsm-mode">
+        <!-- not on mainline (no such control on mainline): <ctl name="GSM mode Enable" value="ON" /> -->
+    </path>
+    <path name="echo-reference">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="SEC_I2S_RX" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="One" /> -->
+    </path>
+    <path name="echo-reference handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="RX_CDC_DMA_RX_0" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="One" /> -->
+    </path>
+    <path name="echo-reference headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="RX_CDC_DMA_RX_0" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="Two" /> -->
+    </path>
+    <path name="echo-reference headset">
+        <path name="echo-reference headphones" />
+    </path>
+    <path name="echo-reference display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="DISPLAY_PORT" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="Two" /> -->
+    </path>
+    <path name="echo-reference display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="DISPLAY_PORT1" /> -->
+    </path>
+    <path name="echo-reference headphones-44.1">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL1 MUX" value="RX_CDC_DMA_RX_0" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="Two" /> -->
+    </path>
+    <path name="echo-reference-voip">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL10 MUX" value="SEC_I2S_RX" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="One" /> -->
+    </path>
+    <path name="echo-reference-voip handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL10 MUX" value="RX_CDC_DMA_RX_0" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="One" /> -->
+    </path>
+    <path name="echo-reference-voip headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="AUDIO_REF_EC_UL10 MUX" value="RX_CDC_DMA_RX_0" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="EC Reference Channels" value="Two" /> -->
+    </path>
+    <path name="deep-buffer-playback">
+        <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia1" value="1" />
+    </path>
+    <path name="deep-buffer-playback handset">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia1" value="1" />
+    </path>
+    <path name="deep-buffer-playback speaker-protected">
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe">
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback speaker-and-display-port">
+        <path name="deep-buffer-playback display-port" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-display-port">
+        <path name="deep-buffer-playback display-port" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-display-port1">
+        <path name="deep-buffer-playback display-port1" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="deep-buffer-playback bt-sco" />
+    </path>
+    <path name="deep-buffer-playback bt-sco-swb">
+        <path name="deep-buffer-playback bt-sco" />
+    </path>
+    <path name="deep-buffer-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback speaker-and-usb-headphones">
+        <path name="deep-buffer-playback usb-headphones" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-usb-headphones">
+        <path name="deep-buffer-playback usb-headphones" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback headphones">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia1" value="1" />
+    </path>
+    <path name="deep-buffer-playback headset">
+        <path name="deep-buffer-playback headphones" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-headphones">
+        <path name="deep-buffer-playback headphones" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-headphones">
+        <path name="deep-buffer-playback headphones" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-bt-sco">
+        <path name="deep-buffer-playback bt-sco" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-bt-sco">
+        <path name="deep-buffer-playback bt-sco" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-bt-sco-wb">
+        <path name="deep-buffer-playback bt-sco-wb" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-usb-headset">
+        <path name="deep-buffer-playback usb-headset" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-bt-sco-wb">
+        <path name="deep-buffer-playback bt-sco-wb" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-and-bt-sco-swb">
+        <path name="deep-buffer-playback bt-sco-swb" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-bt-sco-swb">
+        <path name="deep-buffer-playback bt-sco-swb" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="low-latency-playback">
+        <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia5" value="1" />
+    </path>
+    <path name="low-latency-playback handset">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia5" value="1" />
+    </path>
+    <path name="low-latency-playback speaker-protected">
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe">
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="low-latency-playback bt-sco" />
+    </path>
+    <path name="low-latency-playback bt-sco-swb">
+        <path name="low-latency-playback bt-sco" />
+    </path>
+    <path name="low-latency-playback speaker-and-display-port">
+        <path name="low-latency-playback display-port" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-display-port">
+        <path name="low-latency-playback display-port" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-display-port1">
+        <path name="low-latency-playback display-port1" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="low-latency-playback speaker-and-usb-headphones">
+        <path name="low-latency-playback usb-headphones" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-usb-headphones">
+        <path name="low-latency-playback usb-headphones" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback headphones">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia5" value="1" />
+    </path>
+    <path name="low-latency-playback headset">
+        <path name="low-latency-playback headphones" />
+    </path>
+    <path name="low-latency-playback speaker-and-headphones">
+        <path name="low-latency-playback headphones" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-headphones">
+        <path name="low-latency-playback headphones" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-bt-sco">
+        <path name="low-latency-playback bt-sco" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-bt-sco">
+        <path name="low-latency-playback bt-sco" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-bt-sco-wb">
+        <path name="low-latency-playback bt-sco-wb" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-usb-headset">
+        <path name="low-latency-playback usb-headset" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-bt-sco-wb">
+        <path name="low-latency-playback bt-sco-wb" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-bt-sco-swb">
+        <path name="low-latency-playback bt-sco-swb" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-bt-sco-swb">
+        <path name="low-latency-playback bt-sco-swb" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="audio-ull-playback">
+        <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia8" value="1" />
+    </path>
+    <path name="audio-ull-playback handset">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia8" value="1" />
+    </path>
+    <path name="audio-ull-playback speaker-protected">
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe">
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback headphones">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia8" value="1" />
+    </path>
+    <path name="audio-ull-playback headset">
+        <path name="audio-ull-playback headphones" />
+    </path>
+    <path name="audio-ull-playback speaker-and-headphones">
+        <path name="audio-ull-playback" />
+        <path name="audio-ull-playback headphones" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-headphones">
+        <path name="audio-ull-playback" />
+        <path name="audio-ull-playback headphones" />
+    </path>
+    <path name="audio-ull-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-ull-playback bt-sco" />
+    </path>
+    <path name="audio-ull-playback bt-sco-swb">
+        <path name="audio-ull-playback bt-sco" />
+    </path>
+    <path name="audio-ull-playback speaker-and-display-port">
+        <path name="audio-ull-playback display-port" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-display-port">
+        <path name="audio-ull-playback display-port" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-and-display-port1">
+        <path name="audio-ull-playback display-port1" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback speaker-and-bt-sco">
+        <path name="audio-ull-playback bt-sco" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-bt-sco">
+        <path name="audio-ull-playback bt-sco" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-and-bt-sco-wb">
+        <path name="audio-ull-playback bt-sco-wb" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-and-usb-headset">
+        <path name="audio-ull-playback usb-headset" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-bt-sco-wb">
+        <path name="audio-ull-playback bt-sco-wb" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-and-bt-sco-swb">
+        <path name="audio-ull-playback bt-sco-swb" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-bt-sco-swb">
+        <path name="audio-ull-playback bt-sco-swb" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="multi-channel-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="multi-channel-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="multi-channel-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback">
+        <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia4" value="1" />
+    </path>
+    <path name="compress-offload-playback handset">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia4" value="1" />
+    </path>
+    <path name="compress-offload-playback speaker-protected">
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe">
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="silence-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia9" value="1" /> -->
+    </path>
+    <path name="silence-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia9" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="compress-offload-playback bt-sco" />
+    </path>
+    <path name="compress-offload-playback bt-sco-swb">
+        <path name="compress-offload-playback bt-sco" />
+    </path>
+    <path name="compress-offload-playback speaker-and-display-port">
+        <path name="compress-offload-playback display-port" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-display-port">
+        <path name="compress-offload-playback display-port" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-display-port1">
+        <path name="compress-offload-playback display-port1" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback speaker-and-usb-headphones">
+        <path name="compress-offload-playback usb-headphones" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-usb-headphones">
+        <path name="compress-offload-playback usb-headphones" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback headphones">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia4" value="1" />
+    </path>
+    <path name="compress-offload-playback headset">
+        <path name="compress-offload-playback headphones" />
+    </path>
+    <path name="compress-offload-playback headphones-44.1">
+        <ctl name="RX_CODEC_DMA_RX_0 Audio Mixer MultiMedia4" value="1" />
+    </path>
+    <path name="compress-offload-playback speaker-and-headphones">
+        <path name="compress-offload-playback headphones" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-headphones">
+        <path name="compress-offload-playback headphones" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-bt-sco">
+        <path name="compress-offload-playback bt-sco" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-bt-sco">
+        <path name="compress-offload-playback bt-sco" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-bt-sco-wb">
+        <path name="compress-offload-playback bt-sco-wb" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-usb-headset">
+        <path name="compress-offload-playback usb-headset" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-bt-sco-wb">
+        <path name="compress-offload-playback bt-sco-wb" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-bt-sco-swb">
+        <path name="compress-offload-playback bt-sco-swb" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-bt-sco-swb">
+        <path name="compress-offload-playback bt-sco-swb" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="audio-record">
+        <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="audio-record usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="audio-record bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="audio-record bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-record bt-sco" />
+    </path>
+    <path name="audio-record bt-sco-swb">
+        <path name="audio-record bt-sco" />
+    </path>
+    <path name="audio-record headset-mic">
+        <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="audio-record capture-fm">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia1 Mixer SLIM_8_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-compress">
+        <ctl name="MultiMedia8 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="audio-record-compress headset-mic">
+        <ctl name="MultiMedia8 Mixer TX_CODEC_DMA_TX_4" value="1" />
+    </path>
+    <path name="audio-record-compress bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-compress bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-record-compress bt-sco" />
+    </path>
+    <path name="audio-record-compress bt-sco-swb">
+        <path name="audio-record-compress bt-sco" />
+    </path>
+    <path name="audio-record-compress usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-compress2">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer TX_CDC_DMA_TX_3" value="1" /> -->
+    </path>
+    <path name="audio-record-compress2 bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-compress2 bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-record-compress2 bt-sco" />
+    </path>
+    <path name="audio-record-compress2 bt-sco-swb">
+        <path name="audio-record-compress2 bt-sco" />
+    </path>
+    <path name="audio-record-compress2 usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-compress2 headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia17 Mixer TX_CDC_DMA_TX_4" value="1" /> -->
+    </path>
+    <path name="low-latency-record">
+        <ctl name="MultiMedia8 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="low-latency-record headset-mic">
+        <ctl name="MultiMedia8 Mixer TX_CODEC_DMA_TX_4" value="1" />
+    </path>
+    <path name="low-latency-record bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="low-latency-record bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="low-latency-record bt-sco" />
+    </path>
+    <path name="low-latency-record bt-sco-swb">
+        <path name="low-latency-record bt-sco" />
+    </path>
+    <path name="low-latency-record usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="low-latency-record capture-fm">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer SLIM_8_TX" value="1" /> -->
+    </path>
+    <path name="fm-virtual-record capture-fm">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia2 Mixer SLIM_8_TX" value="1" /> -->
+    </path>
+    <path name="play-fm">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_8 LOOPBACK Volume" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_8_TX" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="1" /> -->
+    </path>
+    <path name="play-fm headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_8 LOOPBACK Volume" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Port Mixer SLIM_8_TX" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="1" /> -->
+    </path>
+    <path name="play-fm headset">
+        <path name="play-fm headphones" />
+    </path>
+    <path name="incall-rec-uplink">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia9 Mixer VOC_REC_UL" value="1" /> -->
+    </path>
+    <path name="incall-rec-uplink bt-sco">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink bt-sco-wb">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink bt-sco-swb">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink usb-headset-mic">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink afe-proxy">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink headset-mic">
+        <path name="incall-rec-uplink" />
+    </path>
+    <path name="incall-rec-uplink-compress">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer VOC_REC_UL" value="1" /> -->
+    </path>
+    <path name="incall-rec-uplink-compress bt-sco">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-uplink-compress bt-sco-wb">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-uplink-compress bt-sco-swb">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-uplink-compress usb-headset-mic">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-uplink-compress afe-proxy">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-uplink-compress headset-mic">
+        <path name="incall-rec-uplink-compress" />
+    </path>
+    <path name="incall-rec-downlink">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia9 Mixer VOC_REC_DL" value="1" /> -->
+    </path>
+    <path name="incall-rec-downlink bt-sco">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink bt-sco-wb">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink bt-sco-swb">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink usb-headset-mic">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink afe-proxy">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink headset-mic">
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-downlink-compress">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia8 Mixer VOC_REC_DL" value="1" /> -->
+    </path>
+    <path name="incall-rec-downlink-compress bt-sco">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-downlink-compress bt-sco-wb">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-downlink-compress bt-sco-swb">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-downlink-compress usb-headset-mic">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-downlink-compress afe-proxy">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-downlink-compress headset-mic">
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink">
+        <path name="incall-rec-uplink" />
+        <path name="incall-rec-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink bt-sco">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink bt-sco-wb">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink bt-sco-swb">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink usb-headset-mic">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink afe-proxy">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink headset-mic">
+        <path name="incall-rec-uplink-and-downlink" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress">
+        <path name="incall-rec-uplink-compress" />
+        <path name="incall-rec-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress bt-sco">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress bt-sco-wb">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress bt-sco-swb">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress usb-headset-mic">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress afe-proxy">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="incall-rec-uplink-and-downlink-compress headset-mic">
+        <path name="incall-rec-uplink-and-downlink-compress" />
+    </path>
+    <path name="hfp-sco">
+    </path>
+    <path name="hfp-sco headphones">
+    </path>
+    <path name="hfp-sco-wb">
+        <path name="hfp-sco" />
+    </path>
+    <path name="hfp-sco-wb headphones">
+        <path name="hfp-sco headphones" />
+    </path>
+    <path name="compress-voip-call">
+        <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_4_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer SLIM_7_TX_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="compress-voip-call bt-sco" />
+    </path>
+    <path name="compress-voip-call bt-sco-swb">
+        <path name="compress-voip-call bt-sco" />
+    </path>
+    <path name="compress-voip-call afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer AFE_PCM_TX_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer TX_CDC_DMA_TX_3_Voip" value="1" /> -->
+    </path>
+    <path name="compress-voip-call usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer Voip" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="Voip_Tx Mixer USB_AUDIO_TX_Voip" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call">
+        <ctl name="SEC_MI2S_RX Voice Mixer VoiceMMode1" value="1" />
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode1-call handset">
+        <ctl name="RX_CODEC_DMA_RX_0 Voice Mixer VoiceMMode1" value="1" />
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode1-call headphones">
+        <ctl name="RX_CODEC_DMA_RX_0 Voice Mixer VoiceMMode1" value="1" />
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode1-call headset">
+        <ctl name="RX_CODEC_DMA_RX_0 Voice Mixer VoiceMMode1" value="1" />
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer TX_CDC_DMA_TX_4_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer SLIM_7_TX_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="voicemmode1-call bt-sco" />
+    </path>
+    <path name="voicemmode1-call bt-sco-swb">
+        <path name="voicemmode1-call bt-sco" />
+    </path>
+    <path name="voicemmode1-call afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer AFE_PCM_TX_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode1-call usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer USB_AUDIO_TX_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call display-port-and-usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer USB_AUDIO_TX_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call display-port1-and-usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode1_Tx Mixer USB_AUDIO_TX_MMode1" value="1" /> -->
+    </path>
+    <path name="voicemmode1-call display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode1-call display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1_RX_Voice Mixer VoiceMMode1" value="1" /> -->
+        <ctl name="VoiceMMode1 Capture Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="voicemmode2-call">
+        <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_4_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIM_7_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer SLIM_7_TX_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="voicemmode2-call bt-sco" />
+    </path>
+    <path name="voicemmode2-call bt-sco-swb">
+        <path name="voicemmode2-call bt-sco" />
+    </path>
+    <path name="voicemmode2-call afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer AFE_PCM_TX_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer USB_AUDIO_TX_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call display-port-and-usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer USB_AUDIO_TX_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call display-port1-and-usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer USB_AUDIO_TX_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="voicemmode2-call display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT_RX_Voice Mixer VoiceMMode2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="VoiceMMode2_Tx Mixer TX_CDC_DMA_TX_3_MMode2" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip">
+        <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip headset">
+        <path name="audio-playback-voip headphones" />
+    </path>
+    <path name="audio-playback-voip bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-playback-voip bt-sco" />
+    </path>
+    <path name="audio-playback-voip bt-sco-swb">
+        <path name="audio-playback-voip bt-sco" />
+    </path>
+    <path name="audio-playback-voip bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="audio-playback-voip speaker-and-display-port">
+        <path name="audio-playback-voip display-port" />
+        <path name="audio-playback-voip" />
+    </path>
+    <path name="audio-playback-voip speaker-safe-and-display-port">
+        <path name="audio-playback-voip display-port" />
+        <path name="audio-playback-voip" />
+    </path>
+    <path name="audio-playback-voip speaker-and-display-port1">
+        <path name="audio-playback-voip display-port1" />
+        <path name="audio-playback-voip" />
+    </path>
+    <path name="audio-record-voip">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer TX_CDC_DMA_TX_3" value="1" /> -->
+    </path>
+    <path name="audio-record-voip usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-voip bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="audio-record-voip bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="audio-record-voip bt-sco" />
+    </path>
+    <path name="audio-record-voip bt-sco-swb">
+        <path name="audio-record-voip bt-sco" />
+    </path>
+    <path name="audio-record-voip headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia10 Mixer TX_CDC_DMA_TX_4" value="1" /> -->
+    </path>
+    <path name="bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIM7_RX ADM Channels" value="Two" /> -->
+    </path>
+    <path name="speaker-and-bt-a2dp">
+        <path name="speaker" />
+        <path name="bt-a2dp" />
+    </path>
+    <path name="speaker-safe-and-bt-a2dp">
+        <path name="speaker-safe" />
+        <path name="bt-a2dp" />
+    </path>
+    <path name="deep-buffer-playback bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia1" value="1" /> -->
+    </path>
+    <path name="low-latency-playback bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia5" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia4" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback2 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia7" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback3 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia10" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback4 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia11" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback5 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia12" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback6 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia13" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback7 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia14" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback8 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia15" value="1" /> -->
+    </path>
+    <path name="compress-offload-playback9 bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="audio-ull-playback bt-a2dp">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia8" value="1" /> -->
+    </path>
+    <path name="deep-buffer-playback speaker-and-bt-a2dp">
+        <path name="deep-buffer-playback bt-a2dp" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="deep-buffer-playback speaker-safe-and-bt-a2dp">
+        <path name="deep-buffer-playback bt-a2dp" />
+        <path name="deep-buffer-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-and-bt-a2dp">
+        <path name="compress-offload-playback bt-a2dp" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="compress-offload-playback speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback bt-a2dp" />
+        <path name="compress-offload-playback" />
+    </path>
+    <path name="low-latency-playback speaker-and-bt-a2dp">
+        <path name="low-latency-playback bt-a2dp" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="low-latency-playback speaker-safe-and-bt-a2dp">
+        <path name="low-latency-playback bt-a2dp" />
+        <path name="low-latency-playback" />
+    </path>
+    <path name="compress-offload-playback2 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback2 bt-a2dp" />
+        <path name="compress-offload-playback2" />
+    </path>
+    <path name="compress-offload-playback2 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback2 bt-a2dp" />
+        <path name="compress-offload-playback2" />
+    </path>
+    <path name="compress-offload-playback3 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback3 bt-a2dp" />
+        <path name="compress-offload-playback3" />
+    </path>
+    <path name="compress-offload-playback3 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback3 bt-a2dp" />
+        <path name="compress-offload-playback3" />
+    </path>
+    <path name="compress-offload-playback4 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback4 bt-a2dp" />
+        <path name="compress-offload-playback4" />
+    </path>
+    <path name="compress-offload-playback4 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback4 bt-a2dp" />
+        <path name="compress-offload-playback4" />
+    </path>
+    <path name="compress-offload-playback5 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback5 bt-a2dp" />
+        <path name="compress-offload-playback5" />
+    </path>
+    <path name="compress-offload-playback5 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback5 bt-a2dp" />
+        <path name="compress-offload-playback5" />
+    </path>
+    <path name="compress-offload-playback6 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback6 bt-a2dp" />
+        <path name="compress-offload-playback6" />
+    </path>
+    <path name="compress-offload-playback6 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback6 bt-a2dp" />
+        <path name="compress-offload-playback6" />
+    </path>
+    <path name="compress-offload-playback7 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback7 bt-a2dp" />
+        <path name="compress-offload-playback7" />
+    </path>
+    <path name="compress-offload-playback7 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback7 bt-a2dp" />
+        <path name="compress-offload-playback7" />
+    </path>
+    <path name="compress-offload-playback8 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback8 bt-a2dp" />
+        <path name="compress-offload-playback8" />
+    </path>
+    <path name="compress-offload-playback8 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback8 bt-a2dp" />
+        <path name="compress-offload-playback8" />
+    </path>
+    <path name="compress-offload-playback9 speaker-and-bt-a2dp">
+        <path name="compress-offload-playback9 bt-a2dp" />
+        <path name="compress-offload-playback9" />
+    </path>
+    <path name="compress-offload-playback9 speaker-safe-and-bt-a2dp">
+        <path name="compress-offload-playback9 bt-a2dp" />
+        <path name="compress-offload-playback9" />
+    </path>
+    <path name="audio-ull-playback speaker-and-bt-a2dp">
+        <path name="audio-ull-playback bt-a2dp" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="audio-ull-playback speaker-safe-and-bt-a2dp">
+        <path name="audio-ull-playback bt-a2dp" />
+        <path name="audio-ull-playback" />
+    </path>
+    <path name="mmap-playback">
+        <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback headset">
+        <path name="mmap-playback headphones" />
+    </path>
+    <path name="mmap-playback speaker-and-headphones">
+        <path name="mmap-playback" />
+        <path name="mmap-playback headphones" />
+    </path>
+    <path name="mmap-playback speaker-safe-and-headphones">
+        <path name="mmap-playback" />
+        <path name="mmap-playback headphones" />
+    </path>
+    <path name="mmap-playback bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="SLIMBUS_7_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="16000" /> -->
+        <path name="mmap-playback bt-sco" />
+    </path>
+    <path name="mmap-playback bt-sco-swb">
+        <path name="mmap-playback bt-sco" />
+    </path>
+    <path name="mmap-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-buffer-playback hdmi">
+        <!-- not on mainline (no such control on mainline): <ctl name="HDMI Mixer MultiMedia16" value="1" /> -->
+    </path>
+    <path name="mmap-playback speaker-and-hdmi">
+        <path name="mmap-playback hdmi" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-safe-and-hdmi">
+        <path name="mmap-playback hdmi" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-and-display-port">
+        <path name="mmap-playback display-port" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-safe-and-display-port">
+        <path name="mmap-playback display-port" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-and-display-port1">
+        <path name="mmap-playback display-port1" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-and-usb-headphones">
+        <path name="mmap-playback usb-headphones" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-playback speaker-safe-and-usb-headphones">
+        <path name="mmap-playback usb-headphones" />
+        <path name="mmap-playback" />
+    </path>
+    <path name="mmap-record">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer TX_CDC_DMA_TX_3" value="1" /> -->
+    </path>
+    <path name="mmap-record bt-sco">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer SLIM_7_TX" value="1" /> -->
+    </path>
+    <path name="mmap-record bt-sco-wb">
+        <!-- not on mainline (no such control on mainline): <ctl name="BT SampleRate" value="KHZ_16" /> -->
+        <path name="mmap-record bt-sco" />
+    </path>
+    <path name="mmap-record bt-sco-swb">
+        <path name="mmap-record bt-sco" />
+    </path>
+    <path name="mmap-record capture-fm">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer SLIM_8_TX" value="1" /> -->
+    </path>
+    <path name="mmap-record usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="mmap-record headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia16 Mixer TX_CDC_DMA_TX_4" value="1" /> -->
+    </path>
+    <path name="hifi-playback display-port">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="hifi-playback display-port1">
+        <!-- not on mainline (no such control on mainline): <ctl name="DISPLAY_PORT1 Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="hifi-playback afe-proxy">
+        <!-- not on mainline (no such control on mainline): <ctl name="AFE_PCM_RX Audio Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="hifi-playback usb-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="hifi-playback usb-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="USB_AUDIO_RX Audio Mixer MultiMedia2" value="1" /> -->
+    </path>
+    <path name="hifi-record">
+        <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="hifi-record headset-mic">
+        <ctl name="MultiMedia2 Mixer TX_CODEC_DMA_TX_3" value="1" />
+    </path>
+    <path name="hifi-record usb-headset-mic">
+        <!-- not on mainline (no such control on mainline): <ctl name="MultiMedia2 Mixer USB_AUDIO_TX" value="1" /> -->
+    </path>
+    <path name="incall-music-uplink">
+        <!-- not on mainline (no such control on mainline): <ctl name="Incall_Music Audio Mixer MultiMedia9" value="1" /> -->
+    </path>
+    <path name="incall-music-uplink speaker">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink handset">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink handset-hac">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink display-port">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink display-port1">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink bt-sco">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink bt-sco-wb">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink bt-sco-swb">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-display-port">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-display-port">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-display-port1">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-display-port1">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink afe-proxy">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink usb-headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink usb-headset">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-usb-headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-usb-headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink headset">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-headphones">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-bt-sco">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-bt-sco">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink voice-tty-hco-handset">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-and-bt-a2dp">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink speaker-safe-and-bt-a2dp">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink bt-a2dp">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="incall-music-uplink afe-proxy">
+        <path name="incall-music-uplink" />
+    </path>
+    <path name="spkr-rx-calib">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="1" /> -->
+    </path>
+    <path name="spkr-vi-record">
+        <!-- not on mainline (no such control on mainline): <ctl name="SEC_MI2S_RX_VI_FB_MUX" value="SEC_MI2S_TX" /> -->
+    </path>
+    <path name="amic1">
+        <!-- mainline: decimators renumbered DEC2->DEC0 (AFE reads DMA ch 0..n-1) -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC0" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="One" /> -->
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC1 Switch" value="1" />
+    </path>
+    <path name="amic2">
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC1" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_4 Channels" value="One" /> -->
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="DEC0_BCS Switch" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP2" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="amic3">
+        <!-- mainline: decimators renumbered DEC2->DEC0 (AFE reads DMA ch 0..n-1) -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC1" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="One" /> -->
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP3" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="mic1">
+        <path name="amic1" />
+    </path>
+    <path name="mic2">
+        <path name="amic3" />
+    </path>
+    <path name="speaker">
+    </path>
+    <path name="speaker-mono">
+    </path>
+    <path name="speaker-mono-2">
+        <path name="speaker-mono" />
+    </path>
+    <path name="speaker-safe">
+        <path name="speaker-mono" />
+    </path>
+    <path name="speaker-reverse">
+        <path name="speaker" />
+    </path>
+    <path name="sidetone-iir">
+        <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band1" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band2" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band3" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band4" value="1" /> -->
+        <!-- not on mainline (no such control on mainline): <ctl name="IIR0 Enable Band5" value="1" /> -->
+    </path>
+    <path name="sidetone-headphones">
+        <path name="sidetone-iir" />
+        <ctl name="IIR0 INP0 Volume" value="40" />
+        <ctl name="IIR0 INP0 MUX" value="DEC2" />
+        <ctl name="RX INT0 MIX2 INP" value="SRC0" />
+        <ctl name="RX INT1 MIX2 INP" value="SRC0" />
+    </path>
+    <path name="sidetone-handset">
+        <path name="sidetone-iir" />
+        <ctl name="IIR0 INP0 Volume" value="54" />
+        <ctl name="IIR0 INP0 MUX" value="DEC2" />
+        <ctl name="RX INT0 MIX2 INP" value="SRC0" />
+    </path>
+    <path name="afe-sidetone">
+        <!-- not on mainline (no such control on mainline): <ctl name="Voice Sidetone Enable" value="1" /> -->
+    </path>
+    <path name="speaker-mic">
+        <path name="amic3" />
+        <ctl name="TX_DEC0 Volume" value="108" />
+        <!-- mainline: TX_DEC0 Volume 108 replaces the ACDB gain -->
+    </path>
+    <path name="speaker-protected">
+    </path>
+    <path name="voice-speaker-protected">
+    </path>
+    <path name="voice-speaker-2-protected">
+    </path>
+    <path name="voice-speaker-stereo-protected">
+        <path name="speaker-protected" />
+    </path>
+    <path name="vi-feedback">
+    </path>
+    <path name="vi-feedback-mono-1">
+    </path>
+    <path name="vi-feedback-mono-2">
+    </path>
+    <path name="handset">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Channels" value="One" /> -->
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="EAR_RDAC Switch" value="1" />
+        <ctl name="RDAC3_MUX" value="RX1" />
+        <ctl name="RX_EAR Mode Switch" value="1" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="HPHL Switch" value="1" />
+        <ctl name="CLSH Switch" value="1" />
+    </path>
+    <path name="handset-mic">
+        <!-- mainline: decimators renumbered DEC2->DEC0 (AFE reads DMA ch 0..n-1) -->
+        <path name="amic3" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="108" />
+        <!-- mainline: TX_DEC0 Volume 108 replaces the ACDB gain -->
+    </path>
+    <path name="headphones">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <ctl name="RX_MACRO RX1 MUX" value="AIF1_PB" />
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0 Channels" value="Two" /> -->
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT1_1 MIX1 INP0" value="RX1" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX INT1 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX_COMP1 Switch" value="1" />
+        <ctl name="RX_COMP2 Switch" value="1" />
+        <ctl name="HPHL_COMP Switch" value="1" />
+        <ctl name="HPHR_COMP Switch" value="1" />
+        <ctl name="HPHL_RDAC Switch" value="1" />
+        <ctl name="HPHR_RDAC Switch" value="1" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="HPHL Switch" value="1" />
+        <ctl name="CLSH Switch" value="1" />
+        <ctl name="HPHR Switch" value="1" />
+    </path>
+    <path name="headphones-44.1">
+        <path name="headphones" />
+    </path>
+    <path name="headphones-hifi-filter">
+        <path name="headphones" />
+    </path>
+    <path name="hph-highquality-mode">
+        <ctl name="RX_HPH PWR Mode" value="LOHIFI" />
+        <ctl name="RX HPH Mode" value="CLS_H_LOHIFI" />
+    </path>
+    <path name="hph-lowpower-mode">
+        <ctl name="RX_HPH PWR Mode" value="ULP" />
+        <ctl name="RX HPH Mode" value="CLS_H_ULP" />
+    </path>
+    <path name="true-native-mode">
+    </path>
+    <path name="line">
+        <path name="headphones" />
+    </path>
+    <path name="headset-mic">
+        <ctl name="ADC2 Volume" value="12" />
+        <ctl name="TX_DEC0 Volume" value="90" />
+        <path name="amic2" />
+    </path>
+    <path name="external-mic">
+        <path name="amic2" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="84" />
+    </path>
+    <path name="voice-handset">
+        <path name="handset" />
+    </path>
+    <path name="voice-handset-tmus">
+        <path name="handset" />
+    </path>
+    <path name="voice-hac-handset">
+        <path name="voice-handset" />
+    </path>
+    <path name="voice-anc-handset">
+        <path name="voice-handset" />
+    </path>
+    <path name="voice-speaker">
+        <path name="speaker-mono" />
+    </path>
+    <path name="voice-speaker-hfp">
+        <path name="voice-speaker" />
+    </path>
+    <path name="voice-speaker-stereo">
+        <path name="speaker" />
+    </path>
+    <path name="voice-speaker-2">
+        <path name="speaker-mono-2" />
+    </path>
+    <path name="voice-speaker-mic">
+        <path name="speaker-mic" />
+    </path>
+    <path name="voice-headphones">
+        <path name="headphones" />
+    </path>
+    <path name="voice-headset">
+        <path name="headphones" />
+    </path>
+    <path name="voice-line">
+        <path name="voice-headphones" />
+    </path>
+    <path name="voice-headset-mic">
+        <path name="headset-mic" />
+    </path>
+    <path name="speaker-and-headphones">
+        <path name="headphones" />
+        <path name="speaker" />
+    </path>
+    <path name="speaker-and-headphones-hifi-filter">
+        <path name="headphones" />
+        <path name="speaker" />
+    </path>
+    <path name="speaker-safe-and-headphones">
+        <path name="headphones" />
+        <path name="speaker-safe" />
+    </path>
+    <path name="speaker-and-line">
+        <path name="speaker-and-headphones" />
+    </path>
+    <path name="speaker-safe-and-line">
+        <path name="speaker-safe-and-headphones" />
+    </path>
+    <path name="usb-headphones">
+    </path>
+    <path name="usb-headset">
+    </path>
+    <path name="afe-proxy">
+    </path>
+    <path name="hdmi">
+    </path>
+    <path name="display-port">
+    </path>
+    <path name="display-port1">
+    </path>
+    <path name="speaker-and-hdmi">
+        <path name="speaker" />
+        <path name="hdmi" />
+    </path>
+    <path name="speaker-and-usb-headphones">
+        <path name="speaker" />
+        <path name="usb-headphones" />
+    </path>
+    <path name="speaker-safe-and-usb-headphones">
+        <path name="speaker-safe" />
+        <path name="usb-headphones" />
+    </path>
+    <path name="speaker-and-display-port">
+        <path name="speaker" />
+        <path name="display-port" />
+    </path>
+    <path name="speaker-and-display-port1">
+        <path name="speaker" />
+        <path name="display-port1" />
+    </path>
+    <path name="speaker-safe-and-display-port">
+        <path name="speaker-safe" />
+        <path name="display-port" />
+    </path>
+    <path name="voice-rec-mic">
+        <!-- mainline: decimators renumbered DEC2->DEC0 (AFE reads DMA ch 0..n-1) -->
+        <path name="speaker-mic" />
+        <ctl name="TX_DEC0 Volume" value="87" />
+        <ctl name="ADC2 Volume" value="15" />
+    </path>
+    <path name="camcorder-mic">
+        <!-- mainline: decimators renumbered DEC2->DEC0 (AFE reads DMA ch 0..n-1) -->
+        <path name="speaker-mic" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="84" />
+    </path>
+    <path name="bt-sco-headset">
+    </path>
+    <path name="bt-sco-mic">
+    </path>
+    <path name="bt-sco-headset-wb">
+    </path>
+    <path name="bt-sco-mic-wb">
+    </path>
+    <path name="bt-sco-mic-swb">
+    </path>
+    <path name="bt-sco-headset-swb">
+    </path>
+    <path name="usb-headset-mic">
+    </path>
+    <path name="capture-fm">
+    </path>
+    <path name="voice-rx">
+    </path>
+    <path name="voice-tx">
+    </path>
+    <path name="handset-dmic-endfire">
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="90" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC1 Volume" value="90" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="Two" /> -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="ADC1" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP3" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC1 Switch" value="1" />
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="camcorder-mic-bf">
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="84" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC1 Volume" value="84" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="Two" /> -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC1" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP3" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="ADC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC1 Switch" value="1" />
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="camcorder-mic-bf-reverse">
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="84" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC1 Volume" value="84" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="Two" /> -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="ADC1" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP3" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC1 Switch" value="1" />
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="speaker-dmic-endfire">
+        <path name="speaker-mic" />
+    </path>
+    <path name="voice-dmic-endfire">
+        <path name="handset-dmic-endfire" />
+        <ctl name="IIR0 INP0 MUX" value="DEC2" />
+    </path>
+    <path name="dmic-endfire">
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="TX_DEC0 Volume" value="84" />
+        <ctl name="ADC2 Volume" value="8" />
+        <ctl name="TX_DEC1 Volume" value="84" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="Two" /> -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="ADC1" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP3" />
+        <ctl name="IIR0 INP0 MUX" value="DEC2" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC1 Switch" value="1" />
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="handset-stereo-dmic-ef">
+        <path name="handset-dmic-endfire" />
+    </path>
+    <path name="speaker-stereo-dmic-ef">
+        <path name="speaker-dmic-endfire" />
+    </path>
+    <path name="voice-dmic-ef-tmus">
+        <path name="voice-dmic-endfire" />
+    </path>
+    <path name="voice-dmic-ef">
+        <path name="voice-dmic-endfire" />
+    </path>
+    <path name="voice-speaker-dmic-ef">
+        <path name="speaker-dmic-endfire" />
+    </path>
+    <path name="voice-speaker-mic-hfp">
+        <path name="voice-speaker-dmic-ef" />
+    </path>
+    <path name="voice-rec-dmic-ef">
+        <path name="dmic-endfire" />
+    </path>
+    <path name="voice-rec-dmic-ef-fluence">
+        <path name="dmic-endfire" />
+    </path>
+    <path name="speaker-dmic-broadside">
+        <path name="speaker-dmic-endfire" />
+    </path>
+    <path name="dmic-broadside">
+        <path name="speaker-dmic-broadside" />
+        <ctl name="IIR0 INP0 MUX" value="DEC2" />
+    </path>
+    <path name="voice-speaker-dmic-broadside">
+        <path name="dmic-broadside" />
+    </path>
+    <path name="tty-headphones">
+        <path name="voice-headphones" />
+    </path>
+    <path name="voice-tty-full-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="FULL" /> -->
+        <path name="tty-headphones" />
+    </path>
+    <path name="voice-tty-full-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="FULL" /> -->
+        <path name="tty-headphones" />
+    </path>
+    <path name="voice-tty-vco-headphones">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="VCO" /> -->
+        <path name="tty-headphones" />
+    </path>
+    <path name="voice-tty-vco-headset">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="VCO" /> -->
+        <path name="tty-headphones" />
+    </path>
+    <path name="voice-tty-hco-handset">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="HCO" /> -->
+        <path name="voice-handset" />
+    </path>
+    <path name="voice-tty-full-headset-mic">
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="ADC1" />
+        <!-- not on mainline (no such control on mainline): <ctl name="TX_CDC_DMA_TX_3 Channels" value="One" /> -->
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+        <ctl name="ADC2 MUX" value="INP2" />
+        <ctl name="ADC2 Volume" value="0" />
+        <!-- mainline: WCD938x SoundWire ports for the controls above -->
+        <ctl name="ADC2 Switch" value="1" />
+    </path>
+    <path name="voice-tty-hco-headset-mic">
+        <path name="voice-tty-full-headset-mic" />
+    </path>
+    <path name="voice-tty-vco-handset-mic">
+        <path name="voice-dmic-ef" />
+    </path>
+    <path name="unprocessed-handset-mic">
+        <path name="handset-mic" />
+    </path>
+    <path name="unprocessed-mic">
+        <path name="unprocessed-handset-mic" />
+    </path>
+    <path name="unprocessed-stereo-mic">
+        <path name="voice-rec-dmic-ef" />
+    </path>
+    <path name="unprocessed-headset-mic">
+        <path name="headset-mic" />
+    </path>
+    <path name="voice-tty-full-usb">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="FULL" /> -->
+        <path name="usb-headphones" />
+    </path>
+    <path name="voice-tty-full-usb-mic">
+        <path name="usb-headset-mic" />
+    </path>
+    <path name="voice-tty-vco-usb">
+        <!-- not on mainline (no such control on mainline): <ctl name="TTY Mode" value="VCO" /> -->
+        <path name="usb-headphones" />
+    </path>
+    <path name="voice-tty-hco-usb-mic">
+        <path name="voice-tty-full-usb-mic" />
+    </path>
+    <path name="ADSP testfwk">
+        <!-- not on mainline (no such control on mainline): <ctl name="RX_CDC_DMA_RX_0_DL_HL Switch" value="1" /> -->
+    </path>
+</mixer>

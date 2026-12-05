@@ -28,6 +28,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/nairo/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek/nt36672c-tianma.bin \
     vendor/motorola/nairo/proprietary/vendor/firmware/aw882xx_spk_reg.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_spk_reg.bin
 
+# Audio: stock mixer paths converted to the mainline card
+# (sm7250-common ml/audio/tools)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/ml/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml
+
 # Stock firmware on the modem partition (GPU zap shader, ADSP, CDSP, modem)
 PRODUCT_PACKAGES += \
     firmware_nairo_image_symlink
