@@ -23,6 +23,7 @@ BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 # modem boots.
 BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     mmi_info \
+    aw8695 \
     gpi \
     i2c-qcom-geni \
     spi-geni-qcom \
