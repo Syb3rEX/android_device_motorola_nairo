@@ -28,6 +28,7 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     i2c-qcom-geni \
     spi-geni-qcom \
     nt36xxx_spi \
+    thermal-generic-adc \
     qcom_qg \
     qcom_smbx \
     qcom-refgen-regulator \
