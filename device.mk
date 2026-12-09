@@ -41,6 +41,23 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/ml/init.nairo.ml.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nairo.ml.rc
 
+# Sensors: the stock Qualcomm sub-HAL and its sensor configs. Only
+# sensors.ssc.so for now: stock's sensors.moto.so (SAR, Moto gestures) reads
+# a downstream sysfs class (/sys/class/sensors) mainline doesn't have.
+PRODUCT_PACKAGES += \
+    sensors.ssc
+
+# As stock (vendor.prop, not built for ml)
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.sensors.allow_non_default_discovery=true \
+    ro.vendor.sensors.glance_approach=false \
+    ro.vendor.sensors.mot_ltv=true
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/ml/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
+    $(call find-copy-subdir-files,*.json,vendor/motorola/nairo/proprietary/vendor/etc/sensors/config,$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config) \
+    vendor/motorola/nairo/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config
+
 # Wi-Fi board data per region (ml/wifi/README)
 PRODUCT_COPY_FILES += \
     vendor/motorola/nairo/proprietary/vendor/firmware/ath10k/WCN3990/hw1.0/board-2-ipa.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath10k/WCN3990/hw1.0/board-2.bin \
@@ -48,4 +65,5 @@ PRODUCT_COPY_FILES += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    vendor/motorola/nairo
