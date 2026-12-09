@@ -31,6 +31,7 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     thermal-generic-adc \
     qcom_qg \
     qcom_smbx \
+    qcom_pmic_tcpm \
     qcom-refgen-regulator \
     qcom-lcdb-regulator \
     panel-novatek-nt36672c \
