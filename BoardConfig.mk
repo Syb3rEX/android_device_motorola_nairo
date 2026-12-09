@@ -32,6 +32,7 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     qcom_qg \
     qcom_smbx \
     qcom_pmic_tcpm \
+    leds-qcom-flash \
     qcom-refgen-regulator \
     qcom-lcdb-regulator \
     panel-novatek-nt36672c \
