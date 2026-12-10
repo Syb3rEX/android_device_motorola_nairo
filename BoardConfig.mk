@@ -33,6 +33,15 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     qcom_smbx \
     qcom_pmic_tcpm \
     leds-qcom-flash \
+    camcc-sm7250 \
+    i2c-qcom-cci \
+    i2c-mux-gpio \
+    wl2864c-regulator \
+    dw9767 \
+    s5kgm1 \
+    s5k4h7 \
+    ov16a1q \
+    qcom-camss \
     qcom-refgen-regulator \
     qcom-lcdb-regulator \
     panel-novatek-nt36672c \
