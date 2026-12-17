@@ -33,6 +33,8 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     qcom_smbx \
     qcom_pmic_tcpm \
     leds-qcom-flash \
+    videocc-sm7250 \
+    qcom-iris \
     camcc-sm7250 \
     i2c-qcom-cci \
     i2c-mux-gpio \
